@@ -1,3 +1,5 @@
+## File format details
+
 Files Supported: JSON 
 
 Examples of files:
