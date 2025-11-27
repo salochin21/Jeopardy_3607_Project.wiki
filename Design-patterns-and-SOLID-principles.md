@@ -2,20 +2,28 @@
 
 There were several design patterns used in this project: 
 
-* Command-This design was used to track all interactions with the application. 
+* Observer-This design was used to track all interactions with the application. 
 
-* Composite- 
+* Composite- The design was used to contain all Categories as well as all questions.
 
-* Command-This design pattern is used to allow players to select Questions as well as select answers to the questions. 
+* Command-
+Classes involved:
+Command interface, RemoteControl ,QuestionPicker, AnswerPicker
+
+This design pattern is used to allow players to select Questions and Answers. It was selected to implement different Commands without being tightly coupled to Remote Control.
 
 ## SOLID principles  
 
 * Single Responsibility-Class QuestionTableDisplay 
 
 * Open/Closed-  
+Command interface:Allow for more Commands to be added without changing RemoteControl.
+
 
 * Liskov Substitution- All displayQuestions implementations can be substituted for each other in QuestionComponent interface 
 
 * Interface Segregation- 
 
 * Dependency Inversion- 
+RemoteControl depends on Command interface
+
