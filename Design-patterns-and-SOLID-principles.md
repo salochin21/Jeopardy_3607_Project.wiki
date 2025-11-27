@@ -14,16 +14,16 @@ This design pattern is used to allow players to select Questions and Answers. It
 
 ## SOLID principles  
 
-* Single Responsibility-Class QuestionTableDisplay 
+* Single Responsibility-Class Player only provides the details for a Player such as Name , ID and score with accessors.
 
 * Open/Closed-  
-Command interface:Allow for more Commands to be added without changing RemoteControl.
+Command interface: Allow for more Commands to be added without changing RemoteControl.
 
+* Liskov Substitution- 
+All displayQuestions (QuestionBank, Question) implementations can be substituted for each other in QuestionComponent interface 
 
-* Liskov Substitution- All displayQuestions implementations can be substituted for each other in QuestionComponent interface 
-
-* Interface Segregation- 
+* Interface Segregation- Interfaces Command and Observer 
 
 * Dependency Inversion- 
-RemoteControl depends on Command interface
+RemoteControl invokes Commands (QuestionPicker, AnswerPicker) for the interface Command 
 
