@@ -30,7 +30,7 @@ This design pattern is used to allow players to select Questions and Answers. It
 * **Liskov Substitution**- 
 All displayQuestions (QuestionBank, Question) implementations can be substituted for each other in QuestionComponent interface 
 
-* **Interface Segregation**- Interfaces Command and Observer are small interfaces that allow
+* **Interface Segregation**- Interfaces Command and Observer are small interfaces.
 
 * **Dependency Inversion**- 
 RemoteControl invokes Commands (QuestionPicker, AnswerPicker) from the interface Command interface instead of using concrete commands.
