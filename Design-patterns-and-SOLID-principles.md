@@ -2,11 +2,20 @@
 
 There were several design patterns used in this project: 
 
-* Observer-This design was used to track all interactions with the application. 
+* **Observer**-
+Classes involved:
+Observer, Logger, FileObserver
 
-* Composite- The design was used to contain all Categories as well as all questions.
+This design was used to track all interactions with the application. 
 
-* Command-
+* **Composite**- 
+Classes involved:
+QuestionComponent, Question, QuestionBank
+
+The design was used to contain all Categories as well as all questions.
+The design was used to contain all Categories in QuestionBank(Stored as ArrayList) which contain multiple questions while allows both classes o have similar behaviour(displayQuestion()).
+
+* **Command**-
 Classes involved:
 Command interface, RemoteControl ,QuestionPicker, AnswerPicker
 
