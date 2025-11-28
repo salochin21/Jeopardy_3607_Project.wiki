@@ -13,7 +13,7 @@ Examples of files:
 Logger Output File:
 
 
-Summary Output File:
+Summary Output File: text, csv, pdf
 
 
 
